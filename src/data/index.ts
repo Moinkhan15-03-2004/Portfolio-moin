@@ -4,8 +4,8 @@ export const personalInfo = {
   location: "New Delhi, India",
   email: "moin46761@gmail.com",
   phone: "+91-9653084366",
-  github: "https://github.com",   // 👈 Replace with your actual GitHub URL
-  kaggle: "https://kaggle.com",   // 👈 Replace with your actual Kaggle URL
+  github: "https://github.com/Moinkhan15-03-2004",   // 👈 Replace with your actual GitHub URL
+  kaggle: "https://www.kaggle.com/moinkhansanu/competitions",   // 👈 Replace with your actual Kaggle URL
   bio: "I'm a Computer Science undergrad at Bundelkhand University (graduating Jun 2026) with hands-on internship experience in both backend and frontend engineering.",
   bio2: "I combine software development with machine learning to build products that are functional and intelligent. Open to remote and hybrid opportunities.",
 };
